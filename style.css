@@ -52,7 +52,7 @@ main {
 
 /* Premier paragraphe */
 main > p {
-    background: white;
+    background: rgb(255, 255, 255);
     padding: 25px;
     border-left: 6px solid var(--couleur-principale);
     border-radius: 12px;
@@ -175,4 +175,38 @@ footer {
     table {
         font-size: 0.9rem;
     }
+}
+
+.outils {
+    position: fixed;
+    top: 12px;
+    right: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 10px;
+    background-color: #0a22997e;
+    border-radius: 8px;
+}
+
+body.sombre {
+    --couleur-principale: #3472f6;
+    --couleur-secondaire: #5d8bf6;
+    --couleur-fond: #373838;
+    --couleur-carte: #2e2d2d;
+    --couleur-texte: #98c1fb;
+    background: linear-gradient(135deg, #223746, #2a3948); 
+}
+
+header.sombre {
+    background: linear-gradient(135deg, #3a3b3f, #1e3a8a);
+    color: rgb(29, 25, 151);
+}
+
+h2.sombre  {
+color: #8bb3eb;
+}
+
+main.sombre > p {
+    background: rgb(58, 57, 57);
 }
