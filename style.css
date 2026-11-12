@@ -1,1 +1,178 @@
 /* Feuille de style de la page « Le poids caché du web » */
+/* Import d'une police moderne */
+
+:root {
+    --couleur-principale: #2563eb;
+    --couleur-secondaire: #0f172a;
+    --couleur-fond: #f8fafc;
+    --couleur-carte: #ffffff;
+    --couleur-texte: #334155;
+    --ombre: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(135deg, #e0f2fe, #f8fafc);
+    color: var(--couleur-texte);
+    line-height: 1.8;
+    padding: 30px;
+}
+
+/* En-tête */
+header {
+    background: linear-gradient(135deg, #2563eb, #1e3a8a);
+    color: white;
+    text-align: center;
+    padding: 50px 30px;
+    border-radius: 20px;
+    box-shadow: var(--ombre);
+    margin-bottom: 40px;
+}
+
+header h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+header p {
+    opacity: 0.9;
+}
+
+/* Contenu principal */
+main {
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* Premier paragraphe */
+main > p {
+    background: white;
+    padding: 25px;
+    border-left: 6px solid var(--couleur-principale);
+    border-radius: 12px;
+    box-shadow: var(--ombre);
+    margin-bottom: 30px;
+}
+
+/* Sections */
+section {
+    background-color: var(--couleur-carte);
+    padding: 30px;
+    margin-bottom: 30px;
+    border-radius: 20px;
+    box-shadow: var(--ombre);
+
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+section:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+
+h2 {
+    color: var(--couleur-principale);
+    margin-bottom: 15px;
+    font-size: 1.8rem;
+}
+
+/* Image */
+img {
+    display: block;
+    max-width: 100%;
+    margin: 20px auto;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+/* Tableau */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+th {
+    background-color: var(--couleur-principale);
+    color: white;
+    padding: 15px;
+    text-align: left;
+}
+
+td {
+    padding: 15px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+tr:nth-child(even) {
+    background-color: #f1f5f9;
+}
+
+tr:hover {
+    background-color: #dbeafe;
+}
+
+/* Liste */
+ul {
+    margin-top: 15px;
+    margin-left: 25px;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+/* Liens */
+a {
+    color: var(--couleur-principale);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Texte important */
+strong {
+    color: #1e3a8a;
+}
+
+/* Pied de page */
+footer {
+    text-align: center;
+    margin-top: 40px;
+    padding: 25px;
+    background-color: var(--couleur-secondaire);
+    color: white;
+    border-radius: 15px;
+    box-shadow: var(--ombre);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    body {
+        padding: 15px;
+    }
+
+    header h1 {
+        font-size: 2rem;
+    }
+
+    section {
+        padding: 20px;
+    }
+
+    table {
+        font-size: 0.9rem;
+    }
+}
